@@ -6,6 +6,12 @@
 
 [Full English Master](portfolio/PORTFOLIO_MASTER_EN.md) · [GEH-Core Public Overview](portfolio/GEH_CORE_PUBLIC_OVERVIEW_EN.md) · [GEH-Core Research Context](technical-evidence/GEH_CORE_RESEARCH_CONTEXT_EN.md) · [Magyar belépőoldal](README_HU.md) · [Technical Validation Manifest](technical-evidence/VALIDATION_MANIFEST.md)
 
+## Featured Case Study
+
+[Cross-vendor collaboration through Gmail drafts (Hungarian case study)](00_GMAIL_DRAFT_CROSS_VENDOR_COLLABORATION/README.md)
+
+
+
 ## Executive Summary
 
 This repository contains the evidence-backed AI workflow and validation portfolio of **Almási Andor**. The work focuses on the practical operating layer between human decision-making and advanced AI systems: structured workflow design, LLM-output validation, human-in-the-loop control, multi-model cross-checking, auditability and provenance, prototype evaluation, and complex project structuring.
