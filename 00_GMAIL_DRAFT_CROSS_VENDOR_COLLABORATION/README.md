@@ -1,6 +1,7 @@
 <!--
 OBJEKTUM: GITHUB-README-HU | ÁLLAPOT: T (tervezet) | MÓDOSÍTOTT (szülő: 20261211-1846\_T, e7aae673)
 SZERZŐ: Claude motor | CÍMZETT: Andor operátor | VERZIÓ ÉS SHA-256: lásd a fájlnevet és az átadási üzenetet
+-->
 
 # Két rivális MI, egy Gmail-piszkozatmappa
 
