@@ -6,6 +6,12 @@
 
 [Teljes magyar Master](portfolio/PORTFOLIO_MASTER_HU.md) · [GEH-Core nyilvános összefoglaló](portfolio/GEH_CORE_PUBLIC_OVERVIEW_HU.md) · [GEH-Core kutatási háttér](technical-evidence/GEH_CORE_RESEARCH_CONTEXT_HU.md) · [English landing page](README.md) · [Technikai validációs jegyzék](technical-evidence/VALIDATION_MANIFEST.md) (angol nyelvű)
 
+## Kiemelt esettanulmány
+
+[Két rivális MI, egy Gmail-piszkozatmappa — magyar esettanulmány](00_GMAIL_DRAFT_CROSS_VENDOR_COLLABORATION/README.md)
+
+
+
 ## Rövid összefoglaló
 
 Ez a repository **Almási Andor bizonyítékalapú AI workflow- és validációs portfólióját** tartalmazza. A munka az emberi döntéshozatal és a fejlett AI-rendszerek közötti gyakorlati működési rétegre összpontosít: strukturált munkafolyamat-tervezésre, LLM-kimenetek validációjára, human-in-the-loop kontrollra, többmodellű keresztellenőrzésre, auditálhatóságra és provenienciára, prototípusértékelésre és komplex projektstrukturálásra.
