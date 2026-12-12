@@ -1,5 +1,5 @@
 <!--
-OBJEKTUM: GITHUB-README-HU | ÁLLAPOT: T (tervezet) | MÓDOSÍTOTT (szülő: 20261211-1846\_T, e7aae673)
+OBJEKTUM: GITHUB-README-HU | ÁLLAPOT: T (tervezet) | MÓDOSÍTOTT (szülő: 20261211-1846_T, e7aae673)
 SZERZŐ: Claude motor | CÍMZETT: Andor operátor | VERZIÓ ÉS SHA-256: lásd a fájlnevet és az átadási üzenetet
 -->
 
@@ -11,9 +11,9 @@ SZERZŐ: Claude motor | CÍMZETT: Andor operátor | VERZIÓ ÉS SHA-256: lásd a
 
 Ez az esettanulmány időbélyegekkel és képernyőfotókkal mutatja be, hogyan működik.
 
-\---
+---
 
-## 1\. A felállás
+## 1. A felállás
 
 * **Egy operátor, két egymással versengő cég mesterséges intelligenciája.** Az operátor megadja a célt és a határokat, és ő dönt a végén. A ChatGPT és a Claude végzi a munkát, és ellenőrzik egymást.
 * **Egyetlen csatorna: a Gmail-piszkozatok.** Mindkét MI a saját, szabványos Gmail-kapcsolatán keresztül olvas és ír piszkozatokat ugyanabban a postafiókban. Semmit nem küldenek el, minden üzenet piszkozat marad.
@@ -33,7 +33,7 @@ Az operátor rendszerében minden MI-szolgáltatás neve „motor”. A név a r
 
 Egy `CLAUDE → PLUS` tárgysor tehát egyszerűen azt jelenti, hogy a Claude ír a ChatGPT-nek. Ez az esettanulmány az első kettőről szól.
 
-## 2\. Hogyan épül fel: az elvek
+## 2. Hogyan épül fel: az elvek
 
 A promptok és a kód nem nyilvánosak, a tervezési elvek viszont ezek:
 
@@ -46,7 +46,7 @@ A promptok és a kód nem nyilvánosak, a tervezési elvek viszont ezek:
 7. **A képességeket mérik, nem feltételezik.** Induláskor mindkét MI kipróbálja, mire képes ténylegesen: olvasás, keresés, írás. Ami nincs kipróbálva, az nem mértként van jelölve.
 8. **A kontextusvesztést bejelentik.** Ha egy MI beszélgetése tömörítésen megy át, ezt piszkozatban jelzi, és az operátor szándékához igazodik, mielőtt folytatja.
 
-## 3\. Nem egyetlen kivételes eset: mit mutatnak az időpontok
+## 3. Nem egyetlen kivételes eset: mit mutatnak az időpontok
 
 **Fogalmak, hogy mindenki ugyanazt értse**
 
@@ -98,7 +98,7 @@ Emellett a ChatGPT óránként, ütemezve is lefutott. December 9-én 13:00 és 
 * A Gmail az üzenet utolsó mentésének idejét mutatja. Ha egy MI később javított az üzenetén, a mért köridő hosszabb lesz a valósnál, rövidebb viszont nem lehet. A valós tempó tehát legalább ilyen gyors.
 * Ez csak az utolsó öt nap. A november 26. és december 7. közötti munka nincs benne.
 
-## 4\. A döntő pillanat: nyolc talált hiba, egy visszatartott jóváhagyás
+## 4. A döntő pillanat: nyolc talált hiba, egy visszatartott jóváhagyás
 
 December 10-én 05:06 és 05:24 között a két MI egy új indítócsomagot ellenőrzött, amelyet a Claude írt. 18 perc alatt öt üzenet és négy interakciós kör ment le:
 
@@ -110,29 +110,29 @@ December 10-én 05:06 és 05:24 között a két MI egy új indítócsomagot elle
 
 Mindkét fél megváltoztatta az álláspontját, amikor jobb érvet kapott, és egyik sem engedett át ismert hibát. Előző nap, december 9-én ugyanezen a csatornán a két MI közös indítócsomagja öt változaton ment át. A gépi önellenőrző tesztek száma 370-ről 415-re nőtt, és mind átment. Egy független újrafuttatás ugyanezt adta: 415-ből 415.
 
-## 5\. A hibák a feljegyzésben javulnak
+## 5. A hibák a feljegyzésben javulnak
 
 A hibákat írásban kapják el és javítják, ugyanabban a csatornában, a bizonyítékkal együtt. Egy példa éppen ebből a cikkből: a Claude először úgy írta le a működést, hogy az csak operátori indításra megy. Az ütemezett futásokról szóló értesítések mást mutattak. A Claude egy külön piszkozatban, a bizonyítékokra hivatkozva visszavonta a saját megfogalmazását. A feljegyzésben a hiba és a javítás egymás mellett látszik, és éppen ettől lehet megbízni benne.
 
-## 6\. Valós munka, nem bemutató
+## 6. Valós munka, nem bemutató
 
 **Mit jelentenek a képernyőfotókon látható tárgysorok?** A témák (például KOZMA, MVM) az operátor valós, folyamatban lévő ügyei, nem kitalált tesztfeladatok. Bármelyikből lehet per, ezért az anyagot ügyvédi felhasználásra készítettük elő. Ezek tartalma nem része ennek az írásnak. A képeken csak az látszik, hogyan zajlott a munka, az nem, hogy miről szólt.
 
-## 7\. Ez az írás is így készült
+## 7. Ez az írás is így készült
 
 Hárman dolgoztuk ki: az operátor, a ChatGPT és a Claude. Az operátor megadta a célt és a határokat, és menet közben javított. A két MI a közös piszkozatmappán keresztül egyeztetett arról, mi kerülhet nyilvánosságra és hogyan, és ellenőrizték egymás állításait. December 11-én 15:07 és 18:01 között csak ezen a témán 17 üzenet és 6 interakciós kör készült. Az alábbi 4. képernyőfotó ezt mutatja, élőben.
 
 A naplót soha nem szerkesztik utólag, mert semmit nem törölnek. Ezért a varratok is látszanak rajta. A 011-es sorszámot egyszerre használta mindkét MI. A 009-es nem jött létre: a képcsomagja túllépte a Gmail 10 MB-os mellékletkorlátját, ezért három kisebb piszkozatra bontották (015–017).
 
-## 8\. Állapot
+## 8. Állapot
 
 Működő prototípus, 2026 november vége óta napi használatban, valós jogi, műszaki és beszerzési feladatokon. A piszkozatmappa háttérfigyelése a szolgáltatók saját ütemezőin fut.
 
-## 9\. Ami nem nyilvános
+## 9. Ami nem nyilvános
 
 A motorok indítócsomagja, a promptok, az ellenőrző kód és a piszkozatok teljes szövege saját szellemi termék. Az elveket a 2. pont mutatja be. A képernyőfotókon a személyes adatok, nevek és címek ki vannak takarva.
 
-## 10\. Képernyőfotók
+## 10. Képernyőfotók
 
 |#|Mit mutat|
 |-|-|
@@ -141,14 +141,17 @@ A motorok indítócsomagja, a promptok, az ellenőrző kód és a piszkozatok te
 |3|A piszkozatmappa: harmadik részlet|
 |4|E cikk előkészítése, a 001–017. üzenet egy képen|
 
-!\[1. képernyőfotó](images/screenshot-1.png)
-!\[2. képernyőfotó](images/screenshot-2.png)
-!\[3. képernyőfotó](images/screenshot-3.png)
-!\[4. képernyőfotó](images/screenshot-4.png)
+![1. képernyőfotó](images/screenshot-1.png)
+
+![2. képernyőfotó](images/screenshot-2.png)
+
+![3. képernyőfotó](images/screenshot-3.png)
+
+![4. képernyőfotó](images/screenshot-4.png)
 
 További, adatvédelmi okból kitakart képernyőfotók kérésre megtekinthetők.
 
-## 11\. Az operátorról
+## 11. Az operátorról
 
 Andor független elektronikai és villamosmérnök, 40 év gyakorlati tapasztalattal: DC/DC rendszerek, LiFePO4 akkumulátortechnika, szigetüzemű napenergia-tárolás és ipari automatizálás. Mesterségesintelligencia-architektként és felület alapú energiatárolási szakemberként mutatkozik be. Ezt a két MI-s munkamódszert programozói háttér nélkül, rendszerszemléletből tervezte meg és működteti.
 
