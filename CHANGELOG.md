@@ -2,6 +2,7 @@
 
 ## Unreleased — Publication Scope Reduction
 
+- Moved the Gmail drafts cross-vendor collaboration case study to its own repository: https://github.com/hyperbetteri/Gmail-Draft-Cross-Vendor-Collaboration (both landing pages link there).
 - Withdrew the public system architecture overviews (HU, EN) and the logical relationship graph pending the intellectual property review. Their content is no longer part of the public portfolio.
 - Added `CITATION.cff` with repository citation metadata.
 - Removed the historical v3.3.1 timestamped snapshots from the public repository.
