@@ -8,7 +8,7 @@
 
 ## Featured Case Study
 
-[Cross-vendor collaboration through Gmail drafts (Hungarian case study)](https://github.com/hyperbetteri/Gmail-Draft-Cross-Vendor-Collaboration)
+[Cross-vendor collaboration through Gmail drafts (Hungarian and English)](https://github.com/hyperbetteri/Gmail-Draft-Cross-Vendor-Collaboration)
 
 
 

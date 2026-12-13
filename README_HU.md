@@ -8,7 +8,7 @@
 
 ## Kiemelt esettanulmány
 
-[Két rivális MI, egy Gmail-piszkozatmappa — magyar esettanulmány](https://github.com/hyperbetteri/Gmail-Draft-Cross-Vendor-Collaboration)
+[Két rivális MI, egy Gmail-piszkozatmappa — magyarul és angolul](https://github.com/hyperbetteri/Gmail-Draft-Cross-Vendor-Collaboration)
 
 
 
